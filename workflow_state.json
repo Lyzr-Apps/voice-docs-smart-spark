@@ -1,0 +1,29 @@
+{
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "agent_id": "698e0bb0f4a646241d13adba",
+      "name": "Voice Support Agent",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "rag_id": "698e0b979cd132f4b7b4d486",
+      "rag_name": "customersupportkb2rnt",
+      "voice_enabled": true,
+      "voice_config": {
+        "initiator": "human",
+        "voice": "alloy",
+        "language": "English"
+      }
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "698e0b979cd132f4b7b4d486",
+      "rag_name": "customersupportkb2rnt",
+      "name": "customer_support_kb",
+      "description": "Knowledge base containing product documentation, technical specifications, HR policies, and employee handbook for customer support inquiries",
+      "used_by_agents": ["698e0bb0f4a646241d13adba"]
+    }
+  ],
+  "schedules": []
+}

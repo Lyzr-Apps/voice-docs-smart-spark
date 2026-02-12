@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Support Agent",
+  "agent_id": "698e0bb0f4a646241d13adba",
+  "description": "Professional customer support agent that answers questions about products, services, and company policies by searching company documentation. Handles natural conversation flow with follow-up questions and clarifications via voice interaction.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}
